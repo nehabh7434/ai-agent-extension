@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Neha AI Reasoning Agent",
+  "version": "1.0",
+  "description": "AI agent with semantic + keyword tools and a rule-based planner.",
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module" 
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

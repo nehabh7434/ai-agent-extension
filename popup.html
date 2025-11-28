@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>AI Agent</title>
+
+  <style>
+    body {
+      background: #111;
+      color: #eee;
+      font-family: "Inter", sans-serif;
+      padding: 18px;
+      width: 350px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 15px;
+      color: #fff;
+      font-weight: 600;
+      font-size: 20px;
+    }
+
+    #query {
+      width: 100%;
+      padding: 12px;
+      font-size: 14px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      background: #222;
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    #run {
+      width: 100%;
+      padding: 12px;
+      font-size: 15px;
+      border-radius: 10px;
+      border: none;
+      background: #4f46e5;
+      color: white;
+      cursor: pointer;
+      margin-bottom: 18px;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    #run:hover {
+      background: #4338ca;
+    }
+
+    .box {
+      background: #1a1a1a;
+      padding: 15px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      border: 1px solid #2c2c2c;
+    }
+
+    .title {
+      font-size: 14px;
+      color: #aaa;
+      margin-bottom: 6px;
+    }
+
+    #bestMatchText {
+      font-size: 16px;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    #traceToggle {
+      width: 100%;
+      background: #333;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      color: #fff;
+      cursor: pointer;
+      margin-top: 5px;
+    }
+
+    #traceContainer {
+      display: none;
+      margin-top: 10px;
+    }
+
+    pre {
+      white-space: pre-wrap;
+      color: #ddd;
+      font-size: 12px;
+      background: #222;
+      padding: 10px;
+      border-radius: 10px;
+      max-height: 300px;
+      overflow-y: auto;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h2>AI Agent</h2>
+
+  <input id="query" placeholder="Ask anything..." />
+
+  <button id="run">Run</button>
+
+  <!-- Best Match Box -->
+  <div class="box">
+    <div class="title">Best Match:</div>
+    <div id="bestMatchText">No query yet.</div>
+    <div id="score" style="margin-top:5px; color:#bbb;"></div>
+    <div id="source" style="margin-top:2px; color:#888;"></div>
+  </div>
+
+  <!-- Trace Panel -->
+  <button id="traceToggle">Toggle Trace</button>
+  <div id="traceContainer">
+    <pre id="traceOutput">No trace yet.</pre>
+  </div>
+
+  <script src="popup.js"></script>
+
+</body>
+</html>
